@@ -1,5 +1,6 @@
 using System;
-
+// Para demonstrar criatividade Adicionei um classe EncerrandoPrograma para fazer uma contagem regressiva e se despedir do usuario ao escolher a opção 4 do menu.
+// Fiz um tratamento com o else aqui na classe Program para aparecer uma msg de erro caso o usuário digite qualquer coisa que não seja os números do menu inicial.
 class Program
 {
     static void Main(string[] args)
